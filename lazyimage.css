@@ -1,0 +1,38 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+header {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: grey;
+  color: white;
+  font-size: 1rem;
+  text-align: center;
+  padding: 1rem;
+}
+
+section {
+  max-width: 800px;
+  margin: auto;
+  padding: 2rem;
+}
+
+img {
+  display: block;
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  transition: filter 0.7s ease-out;
+}
+
+.lazy-img {
+  filter: blur(15px);
+  transform: scale(1.05);
+}
+
+ 

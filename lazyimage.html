@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lazy Image</title>
+    <link rel="stylesheet" href="./lazyimage.css" />
+  </head>
+  <body>
+    <header>
+      <h1>
+        Lazy image loading is a powerful web optimization technique that allows
+        web pages to deliver a faster, more efficient, and more enjoyable
+        experience by intelligently managing when and how visual content is
+        loaded.
+      </h1>
+    </header>
+    <!-- using data attribute for loading img  -->
+    <section>
+      <img
+        src="https://picsum.photos/20/15?random=1"
+        data-src="https://picsum.photos/900/600?random=1"
+        alt="Random image 1"
+        class="lazy-img"
+      />
+      <img
+        src="https://picsum.photos/20/15?random=2"
+        data-src="https://picsum.photos/900/600?random=2"
+        alt="Random image 2"
+        class="lazy-img"
+      />
+      <img
+        src="https://picsum.photos/20/15?random=3"
+        data-src="https://picsum.photos/900/600?random=3"
+        alt="Random image 3"
+        class="lazy-img"
+      />
+      <img
+        src="https://picsum.photos/20/15?random=4"
+        data-src="https://picsum.photos/900/600?random=4"
+        alt="Random image 4"
+        class="lazy-img"
+      />
+    </section>
+
+    <script src="./lazyimage.js"></script>
+  </body>
+</html>
